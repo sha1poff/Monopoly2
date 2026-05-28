@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Monopoly2/Monopoly2.vcxproj" Id="6002a0a6-bb6a-4293-96fd-2cb5c13f76e0" />
+</Solution>
